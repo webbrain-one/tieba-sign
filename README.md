@@ -1,3 +1,5 @@
+
+
 # 百度贴吧 自动签到
 
 ## Action 自动签到
@@ -15,6 +17,8 @@
 ``` shell
 pip install --user tieba-sign
 ```
+
+安装后终端也可直接使用 `tieba-sign` 命令运行。
 
 ## 使用说明
 
@@ -71,4 +75,3 @@ app.sign("python")
 #批量签到
 app.auto_sign()
 ```
-
